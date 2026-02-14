@@ -39,6 +39,77 @@ If you don’t have it, obtain the “In-vehicle coupon recommendation” datase
 python prompt_sunit.py
 ```
 
+### Sample console output
+
+```
+============================================================
+1. MISSING VALUES ANALYSIS
+============================================================
+
+Total missing values per column:
+              Missing Count  Missing Percentage
+car                    12576              99.15
+Bar                       46               0.36
+CoffeeHouse                2               0.02
+...
+
+============================================================
+MISSING DATA HANDLING STRATEGY
+============================================================
+
+Strategy 1: Drop 'car' column
+  Reason: 99.15% missing - column is essentially empty and not useful for analysis
+  ✓ Dropped 'car' column
+
+Strategy 2: Replace missing values in frequency columns with 'never'
+  ✓ Bar: Replaced 46 missing values with 'never'
+  ...
+
+============================================================
+COUPON ACCEPTANCE ANALYSIS
+============================================================
+
+Total observations: 12,684
+
+Accepted (Y = 1): 7,210
+Not Accepted (Y = 0): 5,474
+
+PROPORTIONS:
+Proportion that ACCEPTED the coupon: 0.5686 (56.86%)
+Proportion that DID NOT ACCEPT the coupon: 0.4314 (43.14%)
+
+============================================================
+ANSWER: 56.86% of observations accepted the coupon
+============================================================
+
+Coupon Type Distribution:
+Restaurant(<20)    3992
+Coffee House       3992
+...
+
+============================================================
+BAR COUPON ACCEPTANCE ANALYSIS
+============================================================
+
+Total bar coupon observations: 2,017
+Bar coupons ACCEPTED (Y = 1): 827
+Proportion of bar coupons ACCEPTED: 0.4095 (40.95%)
+...
+
+============================================================
+ACCEPTANCE RATE COMPARISON
+============================================================
+
+Group 1 (Bar >1x/month AND Age >25):
+  Acceptance rate: 0.6932 (69.32%)
+Group 2 (All others):
+  Acceptance rate: 0.3489 (34.89%)
+DIFFERENCE: +0.3443 (+34.43 percentage points)
+...
+```
+
+Figures are saved to the `images/` folder (e.g. `coupon_distribution.png`, `temperature_distribution.png`).
+
 ## What the code does
 
 The script runs the following steps in order:
