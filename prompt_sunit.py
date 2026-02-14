@@ -1570,37 +1570,3 @@ print("the previous analyses. Review the acceptance rates and differences to")
 print("support or modify these hypotheses.")
 print("=" * 60)
 
-
-# ### Independent Investigation
-# 
-# Using the bar coupon example as motivation, you are to explore one of the other coupon groups and try to determine the characteristics of passengers who accept the coupons.  
-
-# In[ ]:
-
-
-
-
-
-# In[ ]:
-
-
-
-
-
-# In[ ]:
-
-
-
-
-
-# In[ ]:
-
-
-
-
-
-# In[ ]:
-
-
-
-
